@@ -1,0 +1,51 @@
+{
+  "schema": "coraos.app.v1",
+  "id": "douban",
+  "name": "豆瓣电影",
+  "description": "豆瓣口碑热榜、Top 250、预告片与热评，一键联动 NAS 影院与全网片源。",
+  "category": "影视发现",
+  "version": "1.0.0",
+  "author": "xpfyg",
+  "license": "GPL-3.0-or-later",
+  "tint": "#2E963D",
+  "runtime": "cora-react",
+  "entry": "dist/bundle.js",
+  "style": "dist/style.css",
+  "icon": "assets/bg.svg",
+  "iconLayers": [
+    {
+      "src": "assets/bg.svg",
+      "depth": 0
+    },
+    {
+      "src": "assets/mid.svg",
+      "depth": 0.45
+    },
+    {
+      "src": "assets/front.svg",
+      "depth": 1
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "豆瓣电影",
+      "description": "高分榜单、影评与预告片大屏探索。",
+      "category": "影视发现"
+    },
+    "zh-TW": {
+      "name": "豆瓣電影",
+      "description": "高分榜單、影評與預告片大螢幕探索。",
+      "category": "影視探索"
+    },
+    "en": {
+      "name": "Douban Movie",
+      "description": "Curated charts, ratings & trailers built for the big screen.",
+      "category": "Discovery"
+    },
+    "ja": {
+      "name": "豆瓣映画",
+      "description": "人気ランキング・レビュー・予告編を大画面で探索。",
+      "category": "映画情報"
+    }
+  }
+}
