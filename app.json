@@ -1,10 +1,10 @@
 {
-  "schema": "coraos.app.v1",
+  "schema": "coraos.app.v2",
   "id": "douban",
   "name": "豆瓣电影",
   "description": "豆瓣口碑热榜、Top 250、预告片与热评，一键联动 NAS 影院与全网片源。",
   "category": "影视发现",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "xpfyg",
   "license": "GPL-3.0-or-later",
   "tint": "#2E963D",
@@ -26,6 +26,19 @@
       "depth": 1
     }
   ],
+  "mediaProxy": {
+    "imageHosts": [
+      "doubanio.com"
+    ],
+    "mediaHosts": [
+      "doubanio.com"
+    ],
+    "defaultMediaMime": "video/mp4",
+    "headers": {
+      "Referer": "https://movie.douban.com/",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
   "i18n": {
     "zh-CN": {
       "name": "豆瓣电影",
